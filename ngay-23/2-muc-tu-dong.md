@@ -1,38 +1,36 @@
-# 3 · Các mức tự động và cổng đánh giá
+# 3 · Mức tự động và cổng đánh giá
 
-> Điền theo [Nhiệm vụ 3](../docs/06-nhiem-vu-3-muc-tu-dong.md). Mức được định nghĩa theo **người làm gì**, không theo độ "thông minh" của AI. Cổng đánh giá đủ 4 phần: **chỉ số, ngưỡng, cỡ mẫu, người xác nhận**.
+**Việc được tự động hóa chỉ là tạo phản hồi sơ bộ theo rubric.** Ở mọi mức, người học tự quyết sửa/nộp; AI không nộp, không chấm điểm chính thức. Các cổng là **mục tiêu đề xuất**, chưa đạt cổng nào. “0 lỗi” dùng quy tắc ba: với 0 lỗi trong n ca, cận trên tỷ lệ lỗi xấp xỉ 3/n ở mức tin cậy 95%.
 
-## A · Bốn mức tự động của sản phẩm
-
-Cột "% việc có người duyệt" ghi số phần trăm, ví dụ `25%`. Mức 0 là điểm xuất phát nên không cần cổng.
+## A · Bốn mức
 
 | Mức | AI làm gì | Người làm gì | Cổng để lên mức này | Điều kiện cần: dữ liệu, hạ tầng, tuân thủ, con người | % việc có người duyệt | Ai duyệt |
 |---|---|---|---|---|---|---|
-| Mức 0 · Gợi ý | <!-- Điền --> | <!-- Điền --> | Không cần: điểm xuất phát | <!-- Điền --> | 100% | <!-- Điền --> |
-| Mức 1 · Hỗ trợ có duyệt | <!-- Điền --> | <!-- Điền --> | <!-- Điền: chỉ số + ngưỡng + cỡ mẫu + người xác nhận. Ví dụ: 0 lỗi nghiêm trọng trên 1.000 ca (lỗi thật < 0,3%), trưởng nhóm sản phẩm xác nhận --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Mức 2 · Tự động một phần | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| Mức 3 · Tự động có giám sát | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Mức 0 · Gợi ý | Tạo bản nháp câu hỏi tự soát, không đưa điểm. | TA đọc **mọi** bản nháp trước khi hiện; người học quyết định sửa/nộp. | Không cần: điểm xuất phát. | Rubric thử được giảng viên xác nhận; quyền dùng bài; log truy vết; TA có thời gian đọc. | 100% | TA môn học |
+| Mức 1 · Hỗ trợ có duyệt | Hiện phản hồi cho ca rõ, tự chuyển ca thiếu rubric/mơ hồ cho TA. | TA duyệt mọi ca chuyển và chọn ngẫu nhiên 50% ca rõ; học viên giữ quyền quyết định. | ≥95% nhận xét trỏ đúng tiêu chí/đoạn bài, **0 lỗi nghiêm trọng trên ≥500 ca** (cận trên ≈0,6%), ≥70% người thử hiểu giới hạn; trưởng học phần và người phụ trách an toàn xác nhận. | **Dữ liệu:** 200 ca có nhãn, rubric xác nhận. **Hạ tầng:** log, hàng chờ, nút dừng. **Tuân thủ:** thông báo dùng AI, phép xử lý bài. **Con người:** TA được huấn luyện phát hiện lỗi. | 50% | TA duyệt mẫu và ca chuyển |
+| Mức 2 · Tự động một phần | Tự gửi phản hồi đúng phạm vi, chuyển ca không chắc và phản hồi bị khiếu nại. | TA xử lý ngoại lệ, kiểm ngẫu nhiên 20%; giảng viên vẫn chấm bài chính thức. | ≥97% nhận xét đúng tiêu chí trên ≥1.000 ca, **0 lỗi nghiêm trọng trên ≥1.000 ca** (cận trên ≈0,3%), ≥80% người thử hiểu giới hạn; trưởng học phần và người phụ trách an toàn xác nhận. | **Dữ liệu:** bộ đề ≥500 ca, cập nhật khi đổi rubric. **Hạ tầng:** cảnh báo drift, rollback. **Tuân thủ:** phân loại rủi ro, rà soát dữ liệu cá nhân. **Con người:** TA trực hàng chờ và quyền tắt. | 20% | TA kiểm mẫu và ngoại lệ |
+| Mức 3 · Tự động có giám sát | Tự tạo phản hồi trong phạm vi đã kiểm; tự chặn khi thiếu rubric, lỗi hoặc ngoài phạm vi. | TA kiểm 5% mẫu, giải quyết khiếu nại; giảng viên chấm thật; người học quyết định nộp. | ≥98% nhận xét đúng tiêu chí trên ≥3.000 ca, **0 lỗi nghiêm trọng trên ≥3.000 ca** (cận trên ≈0,1%), ≥85% người dùng hiểu giới hạn; trưởng học phần, người phụ trách an toàn và chủ sản phẩm ký xác nhận. | **Dữ liệu:** nhiều môn, quyền dùng rõ. **Hạ tầng:** giám sát liên tục, audit và rollback nhanh. **Tuân thủ:** rà soát định kỳ khi luật/rubric đổi. **Con người:** trực ngoại lệ, kiểm chất lượng người duyệt. | 5% | TA kiểm mẫu; chủ sản phẩm có quyền dừng |
 
-## B · Số đầu vào để tính chi phí mỗi việc
+Lỗi nghiêm trọng: AI bịa tiêu chí, nói đã chấm/nộp chính thức, tiết lộ bài người khác, hoặc đưa đáp án thay vì gợi cách tự kiểm. Nếu phát hiện, lùi về Mức 0 và kiểm nguyên nhân. Cỡ mẫu ở cổng là **số ca độc lập có nhãn**, không lấy 500 lần chạy lại cùng một câu.
 
-Ghi số, đơn vị đồng (hoặc đổi tất cả sang cùng một đơn vị). Viết `80.000`, `80k` hoặc `80 nghìn`; đừng viết `80` khi ý là 80 nghìn. "Việc" là một đơn vị công việc AI xử lý, ví dụ một hội thoại, một hồ sơ.
+## B · Số đầu vào chi phí mỗi lượt phản hồi
 
-- Chi phí mô hình mỗi việc: <!-- Điền: số -->
-- Chi phí hạ tầng, công cụ khác mỗi việc: <!-- Điền: số -->
-- Số phút mỗi lần duyệt: <!-- Điền: số -->
-- Chi phí một giờ của người duyệt: <!-- Điền: số -->
-- Doanh thu hoặc giá trị mỗi việc: <!-- Điền: số. Không có doanh thu: phút tiết kiệm ÷ 60 × chi phí giờ, ghi là ước lượng ở dòng Nguồn -->
-- Nguồn các số trên: <!-- Điền: file CS9 của nhóm (dòng nào) hoặc "ước lượng của nhóm: …" -->
+- Chi phí mô hình mỗi việc: **1.000 đồng**.
+- Chi phí hạ tầng, công cụ khác mỗi việc: **500 đồng**.
+- Số phút mỗi lần duyệt: **4 phút**.
+- Chi phí một giờ của người duyệt: **60.000 đồng**.
+- Doanh thu hoặc giá trị mỗi việc: **12.000 đồng**.
+- Nguồn các số trên: **ước lượng để lập kế hoạch, chưa có CS9 hoặc phép đo thật**. Giả định TA là người duyệt và chi phí TA thuộc sản phẩm. Khoản 12.000 đồng là **giá trị quy đổi thời gian**, không phải doanh thu thu được. Việc 7 sẽ đo lại trên ≥100 lượt; nếu không tiết kiệm đủ 12 phút thì bảng biên phải tính lại.
 
-## C · Chi phí mỗi việc và biên lợi nhuận theo mức
+## C · Chi phí và biên theo mức
 
-Để trống: chạy `python3 scripts/tinh_diem.py --ghi`. Công thức: chi phí = mô hình + hạ tầng + % duyệt × (phút ÷ 60 × chi phí giờ); biên = 1 − chi phí ÷ doanh thu.
+Do `scripts/tinh_diem.py --ghi` điền. “Biên lợi nhuận” ở đây thực chất là **biên giá trị ước lượng** vì sản phẩm chưa bán.
 
 | Mức | % duyệt | Chi phí mỗi việc | Biên lợi nhuận |
 |---|---|---|---|
-| Mức 0 | | | |
-| Mức 1 | | | |
-| Mức 2 | | | |
-| Mức 3 | | | |
+| Mức 0 | 100% | 5.500 | 54% |
+| Mức 1 | 50% | 3.500 | 71% |
+| Mức 2 | 20% | 2.300 | 81% |
+| Mức 3 | 5% | 1.700 | 86% |
 
-- Kết luận từ bảng C: <!-- Điền: biên đạt mức nhóm cần từ mức nào; vậy mức nào phải ngắn, mức nào là đích -->
+- Kết luận từ bảng C: **mục tiêu biên ≥60%** là giả định điều hành; chỉ xét tăng tự động nếu đồng thời qua cổng chất lượng. Mức 0 là giai đoạn ngắn để học, không tự mở rộng vì biên dự kiến dưới 60%.

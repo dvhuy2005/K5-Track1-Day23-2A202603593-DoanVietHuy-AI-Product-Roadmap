@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Đoàn Việt Huy
+- Mã học viên: 2A202603593
+- Lớp: L3A
+- Sản phẩm AI: Trợ lý học bài giúp học viên tự kiểm độ rõ của bài nộp theo tiêu chí do giảng viên xác nhận, trước khi họ quyết định sửa hoặc nộp.
 
 | Nhiệm vụ | File |
 |---|---|

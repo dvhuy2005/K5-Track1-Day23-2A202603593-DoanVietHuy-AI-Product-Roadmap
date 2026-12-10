@@ -1,21 +1,17 @@
-# 4 · Bảng Bây giờ / Tiếp theo / Sau này
+# 4 · Bây giờ / Tiếp theo / Sau này
 
-> Điền theo [Nhiệm vụ 4](../docs/07-nhiem-vu-4-lo-trinh.md). Mỗi tầng 1–2 việc lấy từ [danh sách việc](1-danh-sach-viec.md) và [các mức tự động](2-muc-tu-dong.md).
->
-> - **Bây giờ (0–3 tháng):** cam kết, có ngày giao. Đủ **8/8 dòng**.
-> - **Tiếp theo (3–6 tháng):** định hướng. Có giả thuyết, chỉ số và **ngày ra quyết định**; chưa hứa ngày giao.
-> - **Sau này (6–12 tháng):** khám phá. Ít chi tiết, **không ghi ngày**; ghi điều kiện để xem lại hoặc bỏ.
+Mốc kế hoạch **giả định**: bắt đầu 15/12/2026. Ngày 30 = 14/01/2027, ngày 60 = 13/02/2027, ngày 90 = 15/03/2027. Chưa có lịch pilot được xác nhận; nếu không có quyền thử với người học, không được tự ghi mục tiêu là đã đạt.
 
 | Dòng | Bây giờ (0–3 tháng) | Tiếp theo (3–6 tháng) | Sau này (6–12 tháng) |
 |---|---|---|---|
-| 1. Việc chính | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2. Giả thuyết | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3. Chỉ số và ngưỡng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4. Mức tự động | <!-- Điền: từ mức nào lên mức nào --> | <!-- Điền --> | <!-- Điền --> |
-| 5. Cổng đánh giá | <!-- Điền: chỉ số, ngưỡng, cỡ mẫu --> | <!-- Điền --> | <!-- Điền --> |
-| 6. Điều kiện cần | <!-- Điền: dữ liệu, hạ tầng, tuân thủ, con người --> | <!-- Điền --> | <!-- Điền --> |
-| 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
-| 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
+| 1. Việc chính | Hai luồng song song: **nền tin cậy** (việc 1, 2, 3, 6) và **thử phản hồi có căn cứ** (việc 4, 5, 7). Việc 6 có điểm thấp nhưng phải làm trước pilot để đo được lỗi. | Xem xét mở rộng từ Mức 1 lên Mức 2 cho **phản hồi sơ bộ** ở môn có rubric đã xác nhận; không mở rộng việc nộp/chấm thật. | Chỉ nghiên cứu Mức 3 nếu có dữ liệu nhiều môn, quyền dùng rõ và khả năng rollback; không hứa phát hành. |
+| 2. Giả thuyết | Rubric thật + bộ đề + phản hồi có dẫn đoạn bài sẽ giúp học viên sửa cách trình bày trước khi nộp, không cần AI chấm chính thức. | Nếu Mức 1 qua cổng và người học hiểu giới hạn, giảm mẫu TA duyệt từ 50% xuống 20% vẫn giữ chất lượng. | Nếu cổng Mức 2 bền qua nhiều kỳ, giảm mẫu duyệt xuống 5% mà không tăng lỗi nghiêm trọng. |
+| 3. Chỉ số và ngưỡng | Đến ngày 90: 100% rubric pilot được giảng viên xác nhận; ≥200 ca nhãn; ≥100 lượt pilot có phép và trace; ≥95% nhận xét trỏ đúng căn cứ; ≥70% người thử chọn sửa/giữ; 0 lỗi nghiêm trọng. **Đều là mục tiêu.** | Quyết định dựa trên ≥1.000 ca nhãn: ≥97% đúng căn cứ; 0 lỗi nghiêm trọng (cận trên ≈0,3%); ≥80% người thử hiểu giới hạn. | Chỉ xem lại khi ≥3.000 ca độc lập có nhãn, ≥98% đúng căn cứ, 0 lỗi nghiêm trọng (cận trên ≈0,1%) và ≥85% hiểu giới hạn. |
+| 4. Mức tự động | Bắt đầu Mức 0, chỉ thử Mức 1 sau cổng ≥500 ca; **học viên luôn tự quyết nộp**. | Cân nhắc Mức 1 → Mức 2 nếu qua cổng; TA vẫn xử lý ca chuyển và kiểm 20% mẫu. | Có thể xét Mức 2 → Mức 3 có giám sát, TA kiểm 5%, có quyền dừng ngay. |
+| 5. Cổng đánh giá | Mức 1: ≥95% nhận xét đúng căn cứ, 0 lỗi nghiêm trọng trên ≥500 ca độc lập, ≥70% người thử hiểu giới hạn; trưởng học phần và phụ trách an toàn xác nhận. Nếu mới có 200 ca, tiếp tục Mức 0. | Mức 2: ≥97% đúng trên ≥1.000 ca, 0 lỗi nghiêm trọng trên ≥1.000, ≥80% hiểu giới hạn; trưởng học phần và phụ trách an toàn xác nhận. | Mức 3: ≥98% đúng trên ≥3.000 ca, 0 lỗi nghiêm trọng trên ≥3.000, ≥85% hiểu giới hạn; thêm chủ sản phẩm ký. |
+| 6. Điều kiện cần | Rubric được duyệt, dữ liệu được phép dùng, bộ đề có TA gắn nhãn, log, hàng chờ, nút dừng; người học được báo AI chỉ nhận xét sơ bộ. | Dữ liệu ≥500 ca, giám sát lỗi, phân loại rủi ro và quyền xóa bài, TA trực ngoại lệ. | Nhiều môn và kỳ học có dữ liệu phù hợp, giám sát theo thời gian, quy trình audit và rollback diễn tập được. |
+| 7. Căn cứ kinh tế | **Ước lượng, chưa có CS9:** mô hình 1.000đ + hạ tầng 500đ + duyệt 4 phút × 60.000đ/giờ; giá trị giả định 12.000đ/lượt. Script tính Mức 0: 5.500đ, biên giá trị 54%; Mức 1: 3.500đ, 71%. Chỉ dùng làm kế hoạch. | Cùng giả định, Mức 2: 2.300đ, biên 81%. Đo chi phí và phút TA thật trước quyết định; nếu giá trị <12.000đ/lượt thì tính lại. | Cùng giả định, Mức 3: 1.700đ, biên 86%; không coi đó là dự báo doanh thu. |
+| 8. Điều kiện dừng | **NẾU** phát hiện ≥1 nhận xét bịa tiêu chí, lộ bài người khác hoặc tự nhận đã chấm/nộp **vào bất kỳ lần kiểm nào trước 15/03/2027**, **THÌ** ngừng hiện phản hồi tự động, quay về Mức 0 và điều tra; **NẾU** ngày 90 có <70% người thử hiểu giới hạn hoặc <95% nhận xét đúng căn cứ **THÌ** không lên Mức 1, sửa UX/bộ đề. | Nếu điểm đúng <97%, có ≥1 lỗi nghiêm trọng, hoặc người học hiểu giới hạn <80% ở ngày ra quyết định, giữ Mức 1 và sửa. | Nếu Mức 2 không giữ được cổng nhiều kỳ hoặc không chứng minh được quyền dùng dữ liệu, không phát triển Mức 3. |
 
-- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
-- Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->
+- Ngày giao của tầng Bây giờ: 14/01/2027 có rubric, quy trình dữ liệu và tracking; 13/02/2027 có bộ đề 200 ca và prototype phản hồi; 15/03/2027 có báo cáo pilot/cost **nếu được cấp phép thử**.
+- Ngày ra quyết định của tầng Tiếp theo: 15/03/2027 quyết định có thu tiếp dữ liệu Mức 1 hay không; 15/06/2027 quyết định có đủ cổng Mức 2 hay không. Đây là ngày quyết định, **không phải lời hứa giao tính năng**.
